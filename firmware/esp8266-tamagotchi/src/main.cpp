@@ -134,6 +134,9 @@ static void hal_play_frequency(bool_t en)
   {
     noTone(PIN_BUZZER);
     #ifdef ENABLE_TAMA_SOUND_ACTIVE_LOW
+    // noTone() leaves the pin driven, which can keep the buzzer transistor open (constant buzz).
+    // Release the pin and let the pull-up hold it high.
+    pinMode(PIN_BUZZER, INPUT_PULLUP);
     digitalWrite(PIN_BUZZER, HIGH);
     #endif
   }
@@ -384,7 +387,13 @@ void setup()
   pinMode(PIN_BTN_L, INPUT);
   pinMode(PIN_BTN_M, INPUT);
   pinMode(PIN_BTN_R, INPUT);
+#ifdef ENABLE_TAMA_SOUND_ACTIVE_LOW
+  // Start silent: open-drain and high, so the buzzer stays off until the first tone.
+  pinMode(PIN_BUZZER, OUTPUT_OPEN_DRAIN);
+  digitalWrite(PIN_BUZZER, HIGH);
+#else
   pinMode(PIN_BUZZER, OUTPUT);
+#endif
 
   Serial.println(F("Initializing display..."));
   display.begin();

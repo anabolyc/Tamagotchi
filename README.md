@@ -69,6 +69,16 @@ Also, I decided to switch to ESP32-S2 from ESP8266 as they become more and more 
 
 <img width="2959" height="2588" alt="image" src="https://github.com/user-attachments/assets/56465523-89e7-4949-a00a-08f461ae367f" />
 
+#### 3D-printed case (J-Gotchi)
+
+<img width="600" alt="J-Gotchi case with button caps on a rev D kit" src="images/j-gotchi-case.jpg" />
+
+A case and push-button caps for the rev D kit (D1 mini, 0.96" OLED, 2×AAA on the back), designed by [Orel Elimelech](https://www.facebook.com/orel.e) for J-Gotchi, a two-evening workshop in Jerusalem on the Tamagotchi's 30th birthday, where 25 people built this kit and took it home in this case.
+
+Files are in `hardware/rev-d/case-j-gotchi/`: STL for any printer, and Bambu Studio 3MF (A1, PLA). Print the button caps in the case colour.
+
+The case files are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): remix them freely, print them, and ship them with the kit, commercially too. Just credit Orel Elimelech with a link. Also on MakerWorld: https://makerworld.com/en/models/3760989
+
 ### License
 ArduinoGotchi is distributed under the GPLv2 license. See the LICENSE file for more information.
 
