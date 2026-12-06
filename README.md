@@ -71,7 +71,7 @@ Also, I decided to switch to ESP32-S2 from ESP8266 as they become more and more 
 
 #### 3D-printed case (J-Gotchi)
 
-<img width="600" alt="J-Gotchi case on a rev D kit" src="images/j-gotchi-case.jpg" />
+<img width="600" alt="J-Gotchi case with button caps on a rev D kit" src="images/j-gotchi-case.jpg" />
 
 A case and push-button caps for the rev D kit (D1 mini, 0.96" OLED, 2×AAA on the back), designed by [Orel Elimelech](https://www.facebook.com/orel.e) for J-Gotchi, a two-evening workshop in Jerusalem on the Tamagotchi's 30th birthday, where 25 people built this kit and took it home in this case.
 
