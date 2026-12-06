@@ -77,7 +77,7 @@ A case and push-button caps for the rev D kit (D1 mini, 0.96" OLED, 2×AAA on th
 
 Files are in `hardware/rev-d/case-j-gotchi/`: STL for any printer, and Bambu Studio 3MF (A1, PLA). Print the button caps in the case colour.
 
-The case files are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): remix them freely, print them, and ship them with the kit, commercially too. Just credit Orel Elimelech with a link.
+The case files are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): remix them freely, print them, and ship them with the kit, commercially too. Just credit Orel Elimelech with a link. Also on MakerWorld: https://makerworld.com/en/models/3760989
 
 ### License
 ArduinoGotchi is distributed under the GPLv2 license. See the LICENSE file for more information.
